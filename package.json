@@ -1,0 +1,22 @@
+{
+  "name": "ueslei_avaliacao_classe",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest",
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "Mario Biluk",
+  "license": "MIT",
+  "description": "Prova sobre modelagem de sistemas, uso de classes, diagramas e testes unitários",
+  "dependencies": {
+    "@babel/preset-env": "^7.29.0",
+    "jest": "^30.3.0",
+    "readline-sync": "^1.4.10",
+    "vite": "^8.0.0"
+  }
+}

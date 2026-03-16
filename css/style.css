@@ -1,0 +1,44 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    padding: 8px 0;
+    background-color: aliceblue;
+    color: black;
+    text-align: center;
+    align-items: center;
+}
+
+header h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 2rem;
+    color: rgb(5, 1, 42);
+}
+
+header hr{
+    color: rgb(5, 2, 40);;
+}
+
+label{
+    padding: 8px 0;
+    gap: 1rem;
+}
+
+input{
+    gap: 1rem;
+    background-color: antiquewhite;
+    border-radius: 8px;
+    padding: 4px 4px;
+}
+
+button{
+    background-color: rgb(101, 101, 219);
+    color: rgb(4, 39, 70);
+    border-radius: 10px;
+}
+
+
+
